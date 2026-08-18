@@ -1,0 +1,17 @@
+venv
+backend/venv
+frontend/node_modules
+node_modules
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*~
+*.log
+dist
+build
+frontend/dist
+frontend/build
