@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <vType id="car"   accel="2.6" decel="4.5" sigma="0.5" length="5"  maxSpeed="13.89" guiShape="passenger" color="0.8,0.8,0.2"/>
+  <vType id="truck" accel="1.3" decel="3.0" sigma="0.5" length="12" maxSpeed="8.33"  guiShape="truck"     color="0.6,0.3,0.1"/>
+  <vType id="bus"   accel="1.8" decel="3.5" sigma="0.3" length="15" maxSpeed="8.33"  guiShape="bus"       color="0.2,0.5,0.9"/>
+  <route id="ns" edges="n2c c2s"/>
+  <route id="ne" edges="n2c c2e"/>
+  <route id="nw" edges="n2c c2w"/>
+  <route id="sn" edges="s2c c2n"/>
+  <route id="se" edges="s2c c2e"/>
+  <route id="sw" edges="s2c c2w"/>
+  <route id="ew" edges="e2c c2w"/>
+  <route id="en" edges="e2c c2n"/>
+  <route id="es" edges="e2c c2s"/>
+  <route id="we" edges="w2c c2e"/>
+  <route id="wn" edges="w2c c2n"/>
+  <route id="ws" edges="w2c c2s"/>
+  <flow id="f_ns"  type="car"   route="ns" begin="0" end="3600" vehsPerHour="300" departSpeed="random"/>
+  <flow id="f_ne"  type="car"   route="ne" begin="0" end="3600" vehsPerHour="120" departSpeed="random"/>
+  <flow id="f_nw"  type="car"   route="nw" begin="0" end="3600" vehsPerHour="80"  departSpeed="random"/>
+  <flow id="f_sn"  type="car"   route="sn" begin="0" end="3600" vehsPerHour="280" departSpeed="random"/>
+  <flow id="f_se"  type="car"   route="se" begin="0" end="3600" vehsPerHour="100" departSpeed="random"/>
+  <flow id="f_sw"  type="car"   route="sw" begin="0" end="3600" vehsPerHour="70"  departSpeed="random"/>
+  <flow id="f_ew"  type="car"   route="ew" begin="0" end="3600" vehsPerHour="210" departSpeed="random"/>
+  <flow id="f_en"  type="car"   route="en" begin="0" end="3600" vehsPerHour="85"  departSpeed="random"/>
+  <flow id="f_we"  type="car"   route="we" begin="0" end="3600" vehsPerHour="200" departSpeed="random"/>
+  <flow id="f_ws"  type="car"   route="ws" begin="0" end="3600" vehsPerHour="65"  departSpeed="random"/>
+  <flow id="f_trk" type="truck" route="ns" begin="0" end="3600" vehsPerHour="30"  departSpeed="random"/>
+  <flow id="f_bus" type="bus"   route="sn" begin="0" end="3600" vehsPerHour="15"  departSpeed="random"/>
+</routes>

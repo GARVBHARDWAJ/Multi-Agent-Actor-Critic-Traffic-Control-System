@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net version="1.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+  <location netOffset="0,0" convBoundary="-300,-300,300,300" origBoundary="-300,-300,300,300" projParameter="!"/>
+  <node id="center" x="0"    y="0"    type="traffic_light"/>
+  <node id="north"  x="0"    y="300"  type="priority"/>
+  <node id="south"  x="0"    y="-300" type="priority"/>
+  <node id="east"   x="300"  y="0"    type="priority"/>
+  <node id="west"   x="-300" y="0"    type="priority"/>
+  <edge id="n2c" from="north"  to="center" priority="9" numLanes="2" speed="13.89"/>
+  <edge id="c2n" from="center" to="north"  priority="9" numLanes="2" speed="13.89"/>
+  <edge id="s2c" from="south"  to="center" priority="9" numLanes="2" speed="13.89"/>
+  <edge id="c2s" from="center" to="south"  priority="9" numLanes="2" speed="13.89"/>
+  <edge id="e2c" from="east"   to="center" priority="9" numLanes="2" speed="13.89"/>
+  <edge id="c2e" from="center" to="east"   priority="9" numLanes="2" speed="13.89"/>
+  <edge id="w2c" from="west"   to="center" priority="9" numLanes="2" speed="13.89"/>
+  <edge id="c2w" from="center" to="west"   priority="9" numLanes="2" speed="13.89"/>
+  <tlLogic id="center" type="static" programID="0" offset="0">
+    <phase duration="30" state="GGrrGGrr"/>
+    <phase duration="3"  state="yyrryyrrr"/>
+    <phase duration="30" state="rrGGrrGG"/>
+    <phase duration="3"  state="rryyrryy"/>
+  </tlLogic>
+  <connection from="n2c" to="c2s" fromLane="0" toLane="0" tl="center" linkIndex="0" dir="s" state="o"/>
+  <connection from="n2c" to="c2e" fromLane="1" toLane="0" tl="center" linkIndex="1" dir="r" state="o"/>
+  <connection from="s2c" to="c2n" fromLane="0" toLane="0" tl="center" linkIndex="2" dir="s" state="o"/>
+  <connection from="s2c" to="c2w" fromLane="1" toLane="0" tl="center" linkIndex="3" dir="r" state="o"/>
+  <connection from="e2c" to="c2w" fromLane="0" toLane="0" tl="center" linkIndex="4" dir="s" state="o"/>
+  <connection from="e2c" to="c2n" fromLane="1" toLane="0" tl="center" linkIndex="5" dir="r" state="o"/>
+  <connection from="w2c" to="c2e" fromLane="0" toLane="0" tl="center" linkIndex="6" dir="s" state="o"/>
+  <connection from="w2c" to="c2s" fromLane="1" toLane="0" tl="center" linkIndex="7" dir="r" state="o"/>
+</net>

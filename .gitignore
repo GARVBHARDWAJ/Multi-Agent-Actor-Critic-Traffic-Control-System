@@ -1,0 +1,27 @@
+# Python
+venv/
+venv/**
+backend/venv/
+*.pyc
+__pycache__/
+
+# Node
+node_modules/
+frontend/node_modules/
+npm-debug.log
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribution
+dist/
+build/
+
+# Logs
+*.log
