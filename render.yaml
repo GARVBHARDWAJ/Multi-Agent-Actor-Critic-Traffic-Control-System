@@ -1,0 +1,9 @@
+version: 1
+services:
+  - type: web
+    name: maac-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    plan: free
+    buildCommand: ""
+    startCommand: ""
